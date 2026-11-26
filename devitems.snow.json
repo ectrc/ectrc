@@ -880,6 +880,26 @@
 		}
 	},
 	{
+		"id": "Pickaxe_ID_700_ZombieElasticFemale1H_Retrac",
+		"name": "Antimatter Pulse",
+		"description": "Carry a touch of weaponized corruption.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaPickaxe",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Pickaxe_ID_749_GimmickMale_5C033_Retrac",
 		"name": "LeBeau's Bo",
 		"description": "Ain't none swifter, mon cher.\nPart of the Retrac set.",
@@ -1360,6 +1380,26 @@
 		}
 	},
 	{
+		"id": "Backpack_FearlessFlightMenace_Retrac",
+		"name": "2099 Web Cape",
+		"description": "Fresh from the future.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "BID_702_SkirmishFemale_Retrac",
 		"name": "Super Cab-Masher",
 		"description": "I've got next.\nPart of the Retrac set.",
@@ -1460,6 +1500,26 @@
 		}
 	},
 	{
+		"id": "Character_AcrylicStitch_Retrac",
+		"name": "The Winterfest Bandit",
+		"description": "It's a ho-ho-holdup!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_AerialAssaultTrooper_Onyx_Retrac",
 		"name": "Onyx Aerial Assault Trooper",
 		"description": "Rare Onyx Aerial Assault Trooper outfit.\nPart of the Retrac set.",
@@ -1520,6 +1580,26 @@
 		}
 	},
 	{
+		"id": "Character_AgentSherbert_Retrac",
+		"name": "Mariposa",
+		"description": "The daring Dynamo reinvented.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_Akuma_Retrac",
 		"name": "SpookyFLS",
 		"description": "There is no good or evil, only Akuma\nPart of the Retrac set.",
@@ -1543,6 +1623,26 @@
 		"id": "Character_AlderOptic_Retrac",
 		"name": "Triple Threat Sommerset",
 		"description": "She'll see you in the endgame.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_AlmondSplash_Retrac",
+		"name": "Santa Dogg",
+		"description": "Get ready for Snoop on the Stoop.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -1623,6 +1723,26 @@
 		"id": "Character_ArcanaAgate_Retrac",
 		"name": "Daphne Blake",
 		"description": "Jeepers!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_AuraCop_Bullet_Retrac",
+		"name": "Outlaw Midas",
+		"description": "A glittering, SHADOWy gunslinger.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -1783,6 +1903,26 @@
 		"id": "Character_BlockGuy_Retrac",
 		"name": "Steve",
 		"description": "Kinda Looks like steve but also doesn't\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_BlowWire_Retrac",
+		"name": "Yulejacket",
+		"description": "Frosty and fearless.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -2300,6 +2440,26 @@
 		}
 	},
 	{
+		"id": "Character_ClaimReflect_Retrac",
+		"name": "UNSC Spartan",
+		"description": "Humanity's last hope is you.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_ClinchMetal_Retrac",
 		"name": "Hairpin",
 		"description": "Wear out your slicks. \nPart of the Retrac set.",
@@ -2323,6 +2483,26 @@
 		"id": "Character_CloakedFaith_Retrac",
 		"name": "Sakura Red Jade",
 		"description": "Summon the spring.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_CobSink_Retrac",
+		"name": "Champion Clix",
+		"description": "Make winning look easy.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -2443,6 +2623,26 @@
 		"id": "Character_CoolSuitable_Retrac",
 		"name": "Freediver",
 		"description": "Fortnite x O2 phones\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_CordSyrup_Retrac",
+		"name": "Karuta Harley Quinn",
+		"description": "Feudal Gotham's favorite wildcard.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -2660,6 +2860,26 @@
 		}
 	},
 	{
+		"id": "Character_DanderClay_Retrac",
+		"name": "Kiriko",
+		"description": "She's found her own path.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_DangerIndex_Retrac",
 		"name": "Bikini Bottom Ice Spice",
 		"description": "Who raps in a pineapple under the sea?\nPart of the Retrac set.",
@@ -2823,6 +3043,26 @@
 		"id": "Character_DefectGlitch_Retrac",
 		"name": "Glitch",
 		"description": "You are more than your programming.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_DegreeProper_Retrac",
+		"name": "Noodle",
+		"description": "Gorillaz guitarist. Trained assassin. Possible cyborg.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -3520,6 +3760,26 @@
 		}
 	},
 	{
+		"id": "Character_FearlessFlightMenace_Retrac",
+		"name": "Spider-Man 2099",
+		"description": "Brilliant geneticist Miguel O'Hara.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_FeelUnionMoo_Retrac",
 		"name": "Decora Ironmouse",
 		"description": "Demon queen off-duty. When the stream ends, the jammies come out.\nPart of the Retrac set.",
@@ -3600,9 +3860,49 @@
 		}
 	},
 	{
+		"id": "Character_FinchVisit_Retrac",
+		"name": "The Joker (Beyond)",
+		"description": "Re-emerged leader of the Jokerz with a lil birdie's secret.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_FineCheek_Retrac",
 		"name": "Neytiri",
 		"description": "Warrior. Mother. Na'vi.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_FlakeSlide_Retrac",
+		"name": "Pingwin",
+		"description": "Guinning is everything. \nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -3843,6 +4143,26 @@
 		"id": "Character_Foray_Retrac",
 		"name": "Modena Icon",
 		"description": "Embrace your racing soul.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ForwardLake_Dire_Retrac",
+		"name": "Apprentice Rey",
+		"description": "A new generation of Jedi rises.\nPart of the The New Trilogy set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -4360,6 +4680,26 @@
 		}
 	},
 	{
+		"id": "Character_GuideQuiz_Retrac",
+		"name": "Batman Beyond",
+		"description": "Gotham City's future hope, trained by Bruce Wayne.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_GulchTruce_Retrac",
 		"name": "Areta the Vengeful",
 		"description": "All will remain unforgiven.\nPart of the Retrac set.",
@@ -4423,6 +4763,26 @@
 		"id": "Character_HarpTar_Retrac",
 		"name": "Punk Princess Phaedra",
 		"description": "Time for a little undersea rebellion.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_HayBrush_Retrac",
+		"name": "Sally",
+		"description": "Halloween Town's stitched-together seamstress.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -4660,6 +5020,26 @@
 		}
 	},
 	{
+		"id": "Character_HomeRange_Retrac",
+		"name": "Omen Hunter Calamity",
+		"description": "This ain't her first monster rodeo.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_HonorBraceJoust_Retrac",
 		"name": "IShowSpeed",
 		"description": "Siuuuuuuu!\nPart of the Retrac set.",
@@ -4723,6 +5103,26 @@
 		"id": "Character_Husk_Retrac",
 		"name": "Husk",
 		"description": "A devilishly-smooth bartender.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_HybridBoot_Retrac",
+		"name": "Golden Zoey",
+		"description": "HUNTR/X's rapidfire rapper.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -5000,6 +5400,26 @@
 		}
 	},
 	{
+		"id": "Character_IntenseCello_Retrac",
+		"name": "Peter B. Parker",
+		"description": "There's no playbook for being Spider-Man and a new dad.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_InterOrbit_Shock_Retrac",
 		"name": "Imagined Order Hush",
 		"description": "A lieutenant of perfection.\nPart of the Retrac set.",
@@ -5023,6 +5443,26 @@
 		"id": "Character_IronBlaze_Retrac",
 		"name": "Padmé Amidala",
 		"description": "Naboo's most courageous senator.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_IvyCross_Retrac",
+		"name": "Ani Konda",
+		"description": "Poised and poisonous.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -5520,6 +5960,26 @@
 		}
 	},
 	{
+		"id": "Character_LiftingAura_Wave_Retrac",
+		"name": "Aphrodite",
+		"description": "Lead with your heart.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_LiftingRays_Retrac",
 		"name": "Heartseeker Aphrodite",
 		"description": "Find your heart.\nPart of the Retrac set.",
@@ -5660,6 +6120,26 @@
 		}
 	},
 	{
+		"id": "Character_LowerDrop_Retrac",
+		"name": "Golden Mira",
+		"description": "HUNTR/X's fierce choreographer.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_LucidAzalea_Retrac",
 		"name": "Pincera",
 		"description": "Powered by the Island's rarest venom.\nPart of the Retrac set.",
@@ -5763,6 +6243,26 @@
 		"id": "Character_MasalaRail_Retrac",
 		"name": "Ahsoka Tano (Clone Wars)",
 		"description": "A strong-willed Padawan fighting for the Republic.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_MechanicalEngineerRev_Retrac",
+		"name": "Combat Tech Jules",
+		"description": "Fix it on the fly.\nPart of the Intrepid Engines set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -6040,6 +6540,26 @@
 		}
 	},
 	{
+		"id": "Character_MotorMonth_Retrac",
+		"name": "Spider-Woman",
+		"description": "S.H.I.E.L.D. Agent, hero for hire, private investigator... Jessica Drew can do it all.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_Mouse_Retrac",
 		"name": "Camille",
 		"description": "She always manages to squeak by.\nPart of the Retrac set.",
@@ -6120,6 +6640,46 @@
 		}
 	},
 	{
+		"id": "Character_NeonGlow_Retrac",
+		"name": "Hesper King",
+		"description": "She's got you dead to rights.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_NoiseLess_Retrac",
+		"name": "Dynamic Hush",
+		"description": "Outpace the noise.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_NoonDoctor_Retrac",
 		"name": "Dylan Faden",
 		"description": "A powerful parautilitarian working with the Federal Bureau of Control, trying to make amends for the past.\nPart of the Retrac set.",
@@ -6183,6 +6743,26 @@
 		"id": "Character_OceanPearlFNCS_Retrac",
 		"name": "Champion Aphrodite",
 		"description": "For love of the win.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_OmelettePop_Retrac",
+		"name": "Hensey",
+		"description": "She's no chicken.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -6360,6 +6940,46 @@
 		}
 	},
 	{
+		"id": "Character_PastelGlazeGift_Retrac",
+		"name": "Santa Suit Mariah",
+		"description": "All we want for Winterfest is Mariah!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_PastelGlazeGrain_Retrac",
+		"name": "Mariah Carey",
+		"description": "You belong together.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_PatronPoppet_Retrac",
 		"name": "Lexa Hexbringer",
 		"description": "The witching hour has arrived.\nPart of the Retrac set.",
@@ -6520,6 +7140,26 @@
 		}
 	},
 	{
+		"id": "Character_PileStripes_Retrac",
+		"name": "Icy Holly Striker",
+		"description": "Just here for the chill celebration.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_PillowMill_Mastery_Retrac",
 		"name": "Gwenpool",
 		"description": "I played the Galactus Event. That makes me an Avenger, right?\nPart of the Retrac set.",
@@ -6543,6 +7183,26 @@
 		"id": "Character_PineTrimSurge_Retrac",
 		"name": "Savage Siren",
 		"description": "Unforgettably savage. \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_PinkJet_Retrac",
+		"name": "Mina Park",
+		"description": "The metal music scene's most charming menace.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -6600,6 +7260,26 @@
 		}
 	},
 	{
+		"id": "Character_PizzaParty_Retrac",
+		"name": "Piper Pace",
+		"description": "Deliver the victory.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_PlaidCarbon_Retrac",
 		"name": "Zenia",
 		"description": "The road runs wild and free.\nPart of the Retrac set.",
@@ -6623,6 +7303,26 @@
 		"id": "Character_PlantSalad_Retrac",
 		"name": "Korra",
 		"description": "The headstrong and rebellious Avatar striving for balance.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_PlatypusBranch_Retrac",
+		"name": "Apprentice Evie",
+		"description": "A vigilante wielding the Force to spread peace across the galaxy.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -6740,6 +7440,26 @@
 		}
 	},
 	{
+		"id": "Character_PopDroid_Retrac",
+		"name": "Cuddle Team Rider",
+		"description": "Ride the dreamway.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_PowerFarmer_Retrac",
 		"name": "Terminator",
 		"description": "Come with me if you want to live.\nPart of the Retrac set.",
@@ -6820,6 +7540,26 @@
 		}
 	},
 	{
+		"id": "Character_PuffinSmile_Retrac",
+		"name": "Spider-Man Noir",
+		"description": "A more hardened version of Spider-Man who fought crime during the Great Depression in 1933.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_PunkDevilSummerFNCS_Retrac",
 		"name": "Champion Surf Witch",
 		"description": "The best at the beach.\nPart of the Retrac set.",
@@ -6843,6 +7583,26 @@
 		"id": "Character_PureCereal_Retrac",
 		"name": "Ghostface",
 		"description": "What's your favorite scary movie?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_QuailWink_Retrac",
+		"name": "Mira (HUNTR/X)",
+		"description": "The lead choreographer and visual of HUNTR/X.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -7140,6 +7900,26 @@
 		}
 	},
 	{
+		"id": "Character_RedJay_Retrac",
+		"name": "Evie X",
+		"description": "Keep the peace, Syndicator.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_RedOasisApricot_Retrac",
 		"name": "FFC Chloe Kim",
 		"description": "Already a master of fancy footwork.\nPart of the Retrac set.",
@@ -7260,6 +8040,26 @@
 		}
 	},
 	{
+		"id": "Character_RoseDepth_Seed_Retrac",
+		"name": "The Night Rose",
+		"description": "A fearsome demon warrior, bound by ancient duty.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_RoseDust_Retrac",
 		"name": "Spider-Gwen",
 		"description": "All right, people, let's start at the beginning one last time.\nPart of the Retrac set.",
@@ -7323,6 +8123,26 @@
 		"id": "Character_RowLiaison_Cafe_Retrac",
 		"name": "Cat Holloway",
 		"description": "Knock 'em dead.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_RoyalAngst_Tote_Retrac",
+		"name": "Valentina",
+		"description": "Get in, get the goods, and get out with style.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -7520,9 +8340,129 @@
 		}
 	},
 	{
+		"id": "Character_SeleneCobra_Stride_Retrac",
+		"name": "Artemis",
+		"description": "Goddess of the moonlit hunt.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ShadeToll_Retrac",
+		"name": "Nurse Miyako",
+		"description": "Night Shift's most merciful caretaker.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ShakeCrunch_Retrac",
+		"name": "Spider-Punk",
+		"description": "Earth 138's very own arachnid anarchist.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_SharpFang_Retrac",
 		"name": "Helsie",
 		"description": "Adventure-seeker. Vampire staker. Boba master.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ShinToll_Retrac",
+		"name": "Nurse Hikari",
+		"description": "Day Shift's brightest healer.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ShiverFlame_Ace_Retrac",
+		"name": "Brite Raider",
+		"description": "Drive fast. Burn bright.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_ShoneStays_Retrac",
+		"name": "Widowmaker",
+		"description": "Devastating aim.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -7740,6 +8680,26 @@
 		}
 	},
 	{
+		"id": "Character_SleepyUni_Retrac",
+		"name": "Dozy Dreamer",
+		"description": "You could do this in your sleep.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_SlickIntel_Swipe_Retrac",
 		"name": "Grace Crowne",
 		"description": "They'll never know you were here.\nPart of the Retrac set.",
@@ -7823,6 +8783,26 @@
 		"id": "Character_SmoothGriffin_Retrac",
 		"name": "Princess Charlie Morningstar",
 		"description": "Princess of Hell. Founder of Hazbin Hotel.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_SnowKnight_Helm_Retrac",
+		"name": "Spectra Knight",
+		"description": "There is honor in every knight.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -7963,6 +8943,26 @@
 		"id": "Character_SpireTend_Retrac",
 		"name": "Sora",
 		"description": "Keyblade hero who uses the power of friendship to fight.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_SportsFashion_Winter_Retrac",
+		"name": "Arctic Adeline",
+		"description": "Tis the season for fashion.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -8600,6 +9600,26 @@
 		}
 	},
 	{
+		"id": "Character_TennisLeash_Retrac",
+		"name": "Santa Shaq",
+		"description": "Shaq the halls.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_Terra_Retrac",
 		"name": "Waylay",
 		"description": "No one's gonna give you what you want. Work for it.\nPart of the Retrac set.",
@@ -9060,6 +10080,26 @@
 		}
 	},
 	{
+		"id": "Character_TrafficHat_Boba_Retrac",
+		"name": "Joss",
+		"description": "It's not magic. It's chemistry.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_TrainingBot_Retrac",
 		"name": "Training Bot",
 		"description": "Straight from the Valorant Range, getting shot so you can get better.\nPart of the Retrac set.",
@@ -9123,6 +10163,26 @@
 		"id": "Character_TuckBeetle_Retrac",
 		"name": "Platinum Billie Eilish",
 		"description": "You want some more?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_TurnVortex_Retrac",
+		"name": "Golden Rumi",
+		"description": "HUNTR/X's fearless leader.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -9620,6 +10680,26 @@
 		}
 	},
 	{
+		"id": "Character_WaltzScout_Retrac",
+		"name": "Yuki Yubari",
+		"description": "Get revenge for Gogo.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Character_WaningCacti_Retrac",
 		"name": "Kairi",
 		"description": "Sora and Riku’s childhood friend, a girl with a radiant heart.\nPart of the Retrac set.",
@@ -9920,6 +11000,86 @@
 		}
 	},
 	{
+		"id": "CID_968_Athena_Commando_M_TeriyakiFishElf_Retrac",
+		"name": "Fa-La-La-La-Fishstick",
+		"description": "Koi to the world.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_970_Athena_Commando_F_RenegadeRaiderHoliday_Retrac",
+		"name": "Gingerbread Raider",
+		"description": "Let the festivities begin.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_972_Athena_Commando_F_ArcticCamoWoods_Retrac",
+		"name": "Frost Squad",
+		"description": "Ice cold tactics. Ice cold fashion.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_974_Athena_Commando_F_StreetFashionHoliday_Retrac",
+		"name": "Holly Striker",
+		"description": "Just here for the festivities.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_976_Athena_Commando_F_Wombat_0GRTQ_Retrac",
 		"name": "Michonne",
 		"description": "Facing evil brings good people together.\nPart of the Retrac set.",
@@ -9940,9 +11100,89 @@
 		}
 	},
 	{
+		"id": "CID_979_Athena_Commando_M_Snowboarder_Retrac",
+		"name": "Karve",
+		"description": "It's all downhill from here.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_980_Athena_Commando_F_Elf_Retrac",
 		"name": "Snowbell",
 		"description": "Ring in the season by wrapping up a win. \nPart of the Polar Legends set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_982_Athena_Commando_M_DriftWinter_Retrac",
+		"name": "Snow Drift",
+		"description": "Journey into the icy unknown, and drift like the snow.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_983_Athena_Commando_F_CupidWinter_Retrac",
+		"name": "Snowheart",
+		"description": "Hard as stone. Cold as ice.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_987_Athena_Commando_M_Frostbyte_Retrac",
+		"name": "Frost Broker",
+		"description": "Welcome to the deep freeze.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -10300,6 +11540,26 @@
 		}
 	},
 	{
+		"id": "CID_A_044_Athena_Commando_F_NeonCatFashion_64JW3_Retrac",
+		"name": "Alli",
+		"description": "Who're you calling a stray?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_A_047_Athena_Commando_F_Windwalker_Retrac",
 		"name": "Windwalker Echo",
 		"description": "May the winds lead you home.\nPart of the Retrac set.",
@@ -10440,466 +11700,6 @@
 		}
 	},
 	{
-		"id": "CID_A_094_Athena_Commando_F_Cavern_33LMC_Retrac",
-		"name": "Catwoman Zero",
-		"description": "The cat came back.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_096_Athena_Commando_F_TaxiUpgradedMulticolor_Retrac",
-		"name": "Rainbow Racer",
-		"description": "Pedal to the metal, colors to the max.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_117_Athena_Commando_F_Rockstar_Retrac",
-		"name": "Celeste",
-		"description": "Serving cosmic justice on the battlefield.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_127_Athena_Commando_F_MechanicalEngineerSummer_Retrac",
-		"name": "Beach Jules",
-		"description": "Get some R&R to go with your R&D.\nPart of the Cosmos set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_153_Athena_Commando_F_BuffCatFan_TS2DR_Retrac",
-		"name": "Summer Skye",
-		"description": "Combat master, cat protector, and lover of all things kawaii.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_162_Athena_Commando_F_Quarrel_E5D63_Retrac",
-		"name": "Cammy",
-		"description": "For those who I wish to protect...I will fight you!\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_168_Athena_Commando_F_Stands_Retrac",
-		"name": "Melody Maverick",
-		"description": "Stay in key, no matter what.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_169_Athena_Commando_F_Stands_B_Retrac",
-		"name": "Band Pass",
-		"description": "Pitch perfect on the battlefield.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_170_Athena_Commando_F_Stands_C_Retrac",
-		"name": "Amplitude",
-		"description": "Ride the waveforms.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_171_Athena_Commando_F_Stands_D_Retrac",
-		"name": "Harmonizer",
-		"description": "Put on a showstopping performance.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_172_Athena_Commando_F_Stands_E_Retrac",
-		"name": "Pop Prodigy",
-		"description": "The songstress of the summer.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_202_Athena_Commando_F_Division_Retrac",
-		"name": "Kor",
-		"description": "Assassin for hire with some suspicious ties to the IO.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_203_Athena_Commando_F_PunkKoi_Retrac",
-		"name": "Charlotte",
-		"description": "Your typical transforming, monster-slaying teen with a possessed sword.  \nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_205_Athena_Commando_F_TextileRam_GMRJ0_Retrac",
-		"name": "Unchained Ramirez",
-		"description": "She's coming in haute.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_206_Athena_Commando_F_TextileSparkle_V8YSA_Retrac",
-		"name": "Fashion Banshee",
-		"description": "Battle Bus prepped. Runway ready.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_207_Athena_Commando_M_TextileKnight_9TE8L_Retrac",
-		"name": "Game Knight",
-		"description": "So retro you can call it a renaissance.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_215_Athena_Commando_F_SunriseCastle_48TIZ_Retrac",
-		"name": "Chani",
-		"description": "A powerful Fremen warrior and skilled survivalist.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_221_Athena_Commando_M_Relish_8364H_Retrac",
-		"name": "Chris Redfield",
-		"description": "Mansion incident survivor and boulder enthusiast.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_222_Athena_Commando_F_Relish_G6S5T_Retrac",
-		"name": "Jill Valentine",
-		"description": "The Umbrella Corporation doesn't stand a chance.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_224_Athena_Commando_F_ScholarGhoul_Retrac",
-		"name": "Grisabelle",
-		"description": "Voted \"Most Likely to Crave Brains... or Haunt the Place Forever.\" \nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_229_Athena_Commando_F_DisguiseBlack_Retrac",
-		"name": "Tricksy",
-		"description": "Treat the competition to a trick.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_232_Athena_Commando_F_CritterStreak_YILHR_Retrac",
-		"name": "Frankenstein's Bride",
-		"description": "Reanimated and reimagined.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "CID_A_249_Athena_Commando_F_ZombieElastic_Retrac",
-		"name": "Doom Dancer",
-		"description": "Lurch where your will takes you.\nPart of the Retrac set.",
-		"type":
-		{
-			"backendValue": "AthenaCharacter",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Transcendent",
-			"displayValue": "Transcendent"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
 		"id": "EID_7Rings_Retrac",
 		"name": "7 Rings",
 		"description": "I want it, I got it\nPart of the Retrac set.",
@@ -11023,6 +11823,26 @@
 		"id": "EID_AlienNation_Retrac",
 		"name": "Touch",
 		"description": "Get in touch.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_AlmondSplash_Retrac",
+		"name": "Dogghouse Sleigh",
+		"description": "For the doggs.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaDance",
@@ -13900,6 +14720,46 @@
 		}
 	},
 	{
+		"id": "EID_HeavyRoar",
+		"name": "",
+		"description": "",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_HeavyRoar_Retrac",
+		"name": "Mask Up",
+		"description": "Don't Mess with Shady!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "EID_Helium_Retrac",
 		"name": "Still Into You",
 		"description": "Going strong.\nPart of the Retrac set.",
@@ -14420,6 +15280,26 @@
 		}
 	},
 	{
+		"id": "EID_Lateral_7QJD6_Retrac",
+		"name": "Amazing Unmasking",
+		"description": "Because there's still no hole for eating.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "EID_LeapFrog_Retrac",
 		"name": "Jump",
 		"description": "3, 2, 1...\nPart of the Retrac set.",
@@ -14443,6 +15323,46 @@
 		"id": "EID_LegDance_Retrac",
 		"name": "Cutsey can can",
 		"description": "discord.gg/retrac\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_LemonCart_Granite",
+		"name": "",
+		"description": "",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_LemonCart_Granite_Retrac",
+		"name": "The Dogg",
+		"description": "I'm gonna handle this. \nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaDance",
@@ -15420,6 +16340,26 @@
 		}
 	},
 	{
+		"id": "EID_ParallelComic_Retrac",
+		"name": "Neighborly Hang",
+		"description": "Maybe the Daily Bugle was wrong about him!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "EID_PastelGlaze_Retrac",
 		"name": "All I Want For Christmas",
 		"description": "Youuuuu.... Baby!\nPart of the Retrac set.",
@@ -16080,7 +17020,7 @@
 		}
 	},
 	{
-		"id": "EID_RunningMan_Retrac",
+		"id": "EID_RunningMan_Retrac.disabled",
 		"name": "Running Man Remix",
 		"description": "Made by Candl444",
 		"type":
@@ -16723,6 +17663,26 @@
 		"id": "EID_StarStray_Retrac",
 		"name": "BPM Breakdown",
 		"description": "Master the loop and make 'em dance.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_StirredUp_Retrac",
+		"name": "Shake It",
+		"description": "I see you dancing.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaDance",
@@ -17840,6 +18800,46 @@
 		}
 	},
 	{
+		"id": "EID_WordUnity",
+		"name": "",
+		"description": "",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_WordUnity_Retrac",
+		"name": "Anodite Evolution",
+		"description": "Wield mana responsibly.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "EID_Wormy_Retrac",
 		"name": "Wormy",
 		"description": "discord.gg/retrac\nPart of the Retrac set.",
@@ -17863,6 +18863,46 @@
 		"id": "EID_ZebraScramble_Retrac",
 		"name": "Surfin' Bird",
 		"description": "Oh, have you not heard?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_ZombieElastic",
+		"name": "",
+		"description": "",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "EID_ZombieElastic_Retrac",
+		"name": "Zom-beam",
+		"description": "Rise from the grave... and shine. \nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaDance",
@@ -18103,6 +19143,26 @@
 		"id": "LoadingScreen_SafflowerKeyArt_Retrac",
 		"name": "BORN IN CHAOS",
 		"description": "Unleash the power of the Stick of Truth!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaLoadingScreen",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "LSID_365_ZombieElastic_Retrac",
+		"name": "Resurrection Protocol",
+		"description": "Here comes the cavalry...\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaLoadingScreen",
@@ -21240,12 +22300,92 @@
 		}
 	},
 	{
+		"id": "EID_SilentTempo_Retrac",
+		"name": "Ancestral Shift",
+		"description": "Every Era has her purpose.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Pickaxe_ID_508_HistorianMale_6BQSW_Retrac",
 		"name": "Leviathan Axe",
 		"description": "Forged by Brok and Sindri.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaPickaxe",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_AgentSherbert_Retrac",
+		"name": "Cazadora Wings",
+		"description": "The hunt is always with you.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_AlmondSplash_Retrac",
+		"name": "That's Cold Jac!",
+		"description": "The chillest hound in the pound.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_AuraCop_Retrac",
+		"name": "Outlaw's Knife Rack",
+		"description": "Stay sharp and rack 'em up.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
 			"displayValue": ""
 		},
 		"rarity":
@@ -21300,6 +22440,26 @@
 		}
 	},
 	{
+		"id": "Backpack_BlowWire_Retrac",
+		"name": "Yule Bag",
+		"description": "Everything yule need for a wonderful Winterfest.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_BrineGleam_Retrac",
 		"name": "Bunny Hops",
 		"description": "Get hoppin'.\nPart of the Retrac set.",
@@ -21343,6 +22503,46 @@
 		"id": "Backpack_CherryKnot_Retrac",
 		"name": "Cooler the Red",
 		"description": "Ice cold justice.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_ClaimReflect_Retrac",
+		"name": "Shattered Halo Ring",
+		"description": "Some things must be destroyed. \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_CordSyrup_Retrac",
+		"name": "Budpack",
+		"description": "Bud the Hyena, now in cuddly backpack form.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaBackpack",
@@ -21420,9 +22620,69 @@
 		}
 	},
 	{
+		"id": "Backpack_DegreeProper_Retrac",
+		"name": "Noodle's Case",
+		"description": "A must for all sonic assassins.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_FaithPerch_Retrac",
 		"name": "Rebecca Plushie",
 		"description": "Unpredictable, but fluffy.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_FinchVisit_Retrac",
+		"name": "Joker in the Box",
+		"description": "Delivering the punch line. BANG!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_FlakeSlide_Retrac",
+		"name": "Pingwin's Ski Pack",
+		"description": "Time to fly.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaBackpack",
@@ -21460,6 +22720,26 @@
 		}
 	},
 	{
+		"id": "Backpack_GuideQuiz_Retrac",
+		"name": "Batarang (Beyond)",
+		"description": "Batman's trusty all-purpose batarang.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_HeadHunterStarFNCS_Retrac",
 		"name": "Champion's Rucksack",
 		"description": "Ruck up and win it all.\nPart of the Retrac set.",
@@ -21480,9 +22760,129 @@
 		}
 	},
 	{
+		"id": "Backpack_HeavyRoar_Retrac",
+		"name": "Shady Boombox",
+		"description": "Vibrate the concrete.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_HomeRange_Retrac",
+		"name": "Ritual Longhorn",
+		"description": "An undying protector, hung with silver bullets.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_HybridBoot_Retrac",
+		"name": "HUNTR/X Light Stick",
+		"description": "Ready to strengthen the Honmoon?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_IntenseCello_Retrac",
+		"name": "Mayday's Diaper Bag",
+		"description": "As a hero and a father, you've got to be prepared when duty calls.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_IvyCross_Retrac",
+		"name": "Charmer's Coil",
+		"description": "Tip the scales.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_JigsawWaste_Retrac",
 		"name": "Foxy's Side Stage",
 		"description": "Sorry, out of order.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_LemonCartGranite_Retrac",
+		"name": "Dogg House",
+		"description": "It's bumpin' in here.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaBackpack",
@@ -21512,6 +22912,26 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_LiftingAura_Retrac",
+		"name": "Heart's Rest",
+		"description": "Take heart.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
 		},
 		"set":
 		{
@@ -21560,6 +22980,46 @@
 		}
 	},
 	{
+		"id": "Backpack_LowerDrop_Retrac",
+		"name": "HUNTR/X Logo",
+		"description": "Rep your favorite Idols.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_MechanicalEngineerRev_Retrac",
+		"name": "Hacksear Blades",
+		"description": "Hit it with some heat.\nPart of the Intrepid Engines set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_MicroLeaf_Retrac",
 		"name": "Mabel Plushie",
 		"description": "She's a little different from the other animals...\nPart of the Retrac set.",
@@ -21580,9 +23040,69 @@
 		}
 	},
 	{
+		"id": "Backpack_MotorMonth_Retrac",
+		"name": "Venomous Web",
+		"description": "Bio-electric webbing with a familiar emblem.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_NoiseLess_Retrac",
+		"name": "Hush's Hardcase",
+		"description": "Elegant and explosive.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_OceanPearlFNCSShield_Retrac",
 		"name": "FNCS Immortal",
 		"description": "Victory is forever.\nPart of the Champion Series set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_OmelettePop_Retrac",
+		"name": "Cool Chick",
+		"description": "Rule the roost.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaBackpack",
@@ -21620,9 +23140,169 @@
 		}
 	},
 	{
+		"id": "Backpack_PastelGlazeGift_Retrac",
+		"name": "Angelic Wings",
+		"description": "The voice of an angel... and the wings of one too.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PastelGlazeGrain_Retrac",
+		"name": "Gilded Honey Wings",
+		"description": "Spread your wings and prepare to fly.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_PeonyPizza_Retrac",
 		"name": "Miku's Treasure",
 		"description": "The ultimate treasure is song!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PinkJet_Retrac",
+		"name": "Spikeheart",
+		"description": "Creepy, quilted and cute. It goes with everything!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PizzaParty_Retrac",
+		"name": "Stealing Wheel",
+		"description": "Take the wheel.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PlatypusBranch_Retrac",
+		"name": "Twin Blasters",
+		"description": "Stay out of the crossfire.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PopDroid_Retrac",
+		"name": "Cuddlebear Plushie",
+		"description": "Squeeze for good luck.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_PuffinSmile_Retrac",
+		"name": "Spider-Man Noir's Satchel",
+		"description": "Contains tools from another century.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_QuailWink_Retrac",
+		"name": "Mira's Ramyeon",
+		"description": "With extra heat for the spice queen herself.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaBackpack",
@@ -21652,6 +23332,66 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_RedJay_Retrac",
+		"name": "X's Crossfire",
+		"description": "Twin troublemakers.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_RoseDepth_Retrac",
+		"name": "Cursed Marionette",
+		"description": "Bound by ancient darkness.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_RoyalAngst_Retrac",
+		"name": "Loaded Barrel Bag",
+		"description": "Carry the cash in style.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
 		},
 		"set":
 		{
@@ -21720,6 +23460,106 @@
 		}
 	},
 	{
+		"id": "Backpack_SeleneCobra_Retrac",
+		"name": "Huntress Lyre",
+		"description": "An honored instrument of the hunt.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_ShadeToll_Retrac",
+		"name": "Night Shift Monitor",
+		"description": "Don't let them crash!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_ShakeCrunch_Retrac",
+		"name": "Hobie's Amp",
+		"description": "Crank it up and make sure they hear you!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_ShinToll_Retrac",
+		"name": "Day Shift Monitor",
+		"description": "All vital signs, stable!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_ShiverFlame_Retrac",
+		"name": "Raider's Trophy",
+		"description": "Scavenged from the wreck of a less-brite rival.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_ShyTurkey_Retrac",
 		"name": "GrabPack",
 		"description": "Use GrabPack responsibly.\nPart of the Retrac set.",
@@ -21732,6 +23572,26 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_SilentTempo_Retrac",
+		"name": "Chronos Lock",
+		"description": "Lock into the here and now.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
 		},
 		"set":
 		{
@@ -21772,6 +23632,46 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_SleepyUni_Retrac",
+		"name": "Nardo the Narwhal",
+		"description": "Snooze on sleepy seas.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_SnowKnight_Retrac",
+		"name": "Spectra Protector",
+		"description": "This shield has seen everything.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
 		},
 		"set":
 		{
@@ -21840,6 +23740,26 @@
 		}
 	},
 	{
+		"id": "Backpack_TennisLeash_Retrac",
+		"name": "Santa Shaqpack",
+		"description": "It's not a backpack. It's a Shaqpack.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_TerryBroke_Retrac",
 		"name": "Old Sack",
 		"description": "A sack full of supplies to help you survive the night.\nPart of the Retrac set.",
@@ -21880,6 +23800,46 @@
 		}
 	},
 	{
+		"id": "Backpack_TrafficHat_Retrac",
+		"name": "Bunsen Backburner",
+		"description": "Spark a bright idea.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_TurnVortex_Retrac",
+		"name": "Kimbap To Go",
+		"description": "A Korean snack for your back.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Backpack_TweakSmirk_Retrac",
 		"name": "Twilight Trill",
 		"description": "Mercy is not forgiveness.\nPart of the Retrac set.",
@@ -21900,6 +23860,66 @@
 		}
 	},
 	{
+		"id": "Backpack_WaltzScout_Retrac",
+		"name": "Yuki's Vengeance Axes",
+		"description": "This one's for Gogo.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Backpack_WordUnity_Retrac",
+		"name": "Gwen's Grimoire",
+		"description": "Legible only to those with magic powers.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_578_SportsFashion_Retrac",
+		"name": "Angular Chic",
+		"description": "Hit your triangles.\nPart of the Colorway set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "BID_658_Historian_4RCG3",
 		"name": "Mimir",
 		"description": "Wise and wizened.\nPart of the Retrac set.",
@@ -21912,6 +23932,286 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_664_RenegadeRaiderHoliday_Retrac",
+		"name": "Bitter Sweets",
+		"description": "Baked to perfection and frosted for a fight.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_666_TeriyakiFishElf_Retrac",
+		"name": "The Fishcracker",
+		"description": "Someone carved it special.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_672_StreetFashionHoliday_Retrac",
+		"name": "Holly Jolly Hatchet",
+		"description": "Honed for maximum cheer. \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_680_DriftWinter_Retrac",
+		"name": "Ice Kitsune",
+		"description": "Frosty-tailed frozen fox.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_683_CupidWinterFemale_Retrac",
+		"name": "Wings of Frost",
+		"description": "Soar on the frozen gale.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_722_NeonCatFashion_KEP9B_Retrac",
+		"name": "Squee",
+		"description": "... he's just sleeping.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_893_ZombieElastic_Retrac",
+		"name": "Stained Mantle",
+		"description": "Once inspiring, now terrifying.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_895_ZombieElasticNeon_Retrac",
+		"name": "Dead Pixels",
+		"description": "I think something's wrong with your V-Sync.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_899_NeonCatTech_Retrac",
+		"name": "Neural-Scratch Claws",
+		"description": "Matte black kitty claws for one tough cat.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_932_Peppermint_Retrac",
+		"name": "Frost Blast",
+		"description": "Eternally cool. \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_933_CatBurglarWinter_Retrac",
+		"name": "Cold Dagger Pack",
+		"description": "For the chilliest capers.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_934_JurassicArchaeologyWinter_Retrac",
+		"name": "Glacial Backplate",
+		"description": "Shield yourself with a tiny piece of a big glacier.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_935_RenegadeRaiderIce_Retrac",
+		"name": "Frozebud",
+		"description": "Frosted, floral, and fashionable. \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "BID_974_Binary_Retrac",
+		"name": "The Imagined Wingspan ",
+		"description": "Imagination rises above all else. \nPart of the The Seven set.",
+		"type":
+		{
+			"backendValue": "AthenaBackpack",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
 		},
 		"set":
 		{
@@ -22040,6 +24340,66 @@
 		}
 	},
 	{
+		"id": "Character_HeavyRoar_Retrac",
+		"name": "Slim Shady",
+		"description": "Eminem's Evil Twin.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_LemonCartGranite_Retrac",
+		"name": "Snoop Dogg",
+		"description": "S-N-Double O-P D-O-Double G.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_WordUnity_Retrac",
+		"name": "Gwen Tennyson",
+		"description": "She's not about to let anyone down.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_963_Athena_Commando_F_Lexa_Retrac",
 		"name": "Lexa",
 		"description": "Don't let the smile fool you.\nPart of the Retrac set.",
@@ -22100,9 +24460,669 @@
 		}
 	},
 	{
+		"id": "CID_A_094_Athena_Commando_F_Cavern_33LMC_Retrac",
+		"name": "Catwoman Zero",
+		"description": "The cat came back.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_096_Athena_Commando_F_TaxiUpgradedMulticolor_Retrac",
+		"name": "Rainbow Racer",
+		"description": "Pedal to the metal, colors to the max.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_117_Athena_Commando_F_Rockstar_Retrac",
+		"name": "Celeste",
+		"description": "Serving cosmic justice on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_127_Athena_Commando_F_MechanicalEngineerSummer_Retrac",
+		"name": "Beach Jules",
+		"description": "Get some R&R to go with your R&D.\nPart of the Cosmos set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_153_Athena_Commando_F_BuffCatFan_TS2DR_Retrac",
+		"name": "Summer Skye",
+		"description": "Combat master, cat protector, and lover of all things kawaii.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_162_Athena_Commando_F_Quarrel_E5D63_Retrac",
+		"name": "Cammy",
+		"description": "For those who I wish to protect...I will fight you!\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_168_Athena_Commando_F_Stands_Retrac",
+		"name": "Melody Maverick",
+		"description": "Stay in key, no matter what.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_169_Athena_Commando_F_Stands_B_Retrac",
+		"name": "Band Pass",
+		"description": "Pitch perfect on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_170_Athena_Commando_F_Stands_C_Retrac",
+		"name": "Amplitude",
+		"description": "Ride the waveforms.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_171_Athena_Commando_F_Stands_D_Retrac",
+		"name": "Harmonizer",
+		"description": "Put on a showstopping performance.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_172_Athena_Commando_F_Stands_E_Retrac",
+		"name": "Pop Prodigy",
+		"description": "The songstress of the summer.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_202_Athena_Commando_F_Division_Retrac",
+		"name": "Kor",
+		"description": "Assassin for hire with some suspicious ties to the IO.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_203_Athena_Commando_F_PunkKoi_Retrac",
+		"name": "Charlotte",
+		"description": "Your typical transforming, monster-slaying teen with a possessed sword.  \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_205_Athena_Commando_F_TextileRam_GMRJ0_Retrac",
+		"name": "Unchained Ramirez",
+		"description": "She's coming in haute.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_206_Athena_Commando_F_TextileSparkle_V8YSA_Retrac",
+		"name": "Fashion Banshee",
+		"description": "Battle Bus prepped. Runway ready.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_207_Athena_Commando_M_TextileKnight_9TE8L_Retrac",
+		"name": "Game Knight",
+		"description": "So retro you can call it a renaissance.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_215_Athena_Commando_F_SunriseCastle_48TIZ_Retrac",
+		"name": "Chani",
+		"description": "A powerful Fremen warrior and skilled survivalist.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_221_Athena_Commando_M_Relish_8364H_Retrac",
+		"name": "Chris Redfield",
+		"description": "Mansion incident survivor and boulder enthusiast.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_222_Athena_Commando_F_Relish_G6S5T_Retrac",
+		"name": "Jill Valentine",
+		"description": "The Umbrella Corporation doesn't stand a chance.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_224_Athena_Commando_F_ScholarGhoul_Retrac",
+		"name": "Grisabelle",
+		"description": "Voted \"Most Likely to Crave Brains... or Haunt the Place Forever.\" \nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_229_Athena_Commando_F_DisguiseBlack_Retrac",
+		"name": "Tricksy",
+		"description": "Treat the competition to a trick.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_232_Athena_Commando_F_CritterStreak_YILHR_Retrac",
+		"name": "Frankenstein's Bride",
+		"description": "Reanimated and reimagined.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_244_Athena_Commando_M_ZombieElastic_Retrac",
+		"name": "Haunted Hunter",
+		"description": "Always feed your hunger.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_245_Athena_Commando_M_ZombieElastic_B_Retrac",
+		"name": "Horrorsonic",
+		"description": "First to the brains, every time.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_246_Athena_Commando_M_ZombieElastic_C_Retrac",
+		"name": "Boo-lastoff",
+		"description": "No vitals, all victories.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_247_Athena_Commando_M_ZombieElastic_D_Retrac",
+		"name": "Wanderlost",
+		"description": "Predictably undead.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_248_Athena_Commando_M_ZombieElastic_E_Retrac",
+		"name": "The Bitey Volt",
+		"description": "He's one dead battery.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_249_Athena_Commando_F_ZombieElastic_Retrac",
+		"name": "Doom Dancer",
+		"description": "Lurch where your will takes you.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_250_Athena_Commando_F_ZombieElastic_B_Retrac",
+		"name": "They're Back-Lash",
+		"description": "Reanimate, and strike back.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_251_Athena_Commando_F_ZombieElastic_C_Retrac",
+		"name": "Extinguished Firebrand",
+		"description": "Peril on the event horizon.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_252_Athena_Commando_F_ZombieElastic_D_Retrac",
+		"name": "Putrid Polarity",
+		"description": "Follow the bright light.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_253_Athena_Commando_F_ZombieElastic_E_Retrac",
+		"name": "Jolterror",
+		"description": "Champion of the spectral winds.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_A_256_Athena_Commando_F_UproarBraids_8IOZW_Retrac",
 		"name": "Arcane Jinx",
 		"description": "She's a totally innocent bystander... with a rocket launcher.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_258_Athena_Commando_F_NeonCatTech_Retrac",
+		"name": "NeuraLynx",
+		"description": "Ready for whenever cat-astrophe strikes.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -22143,6 +25163,46 @@
 		"id": "CID_A_266_Athena_Commando_F_Grandeur_9CO1M_Retrac",
 		"name": "Renee",
 		"description": "Technical design, tactical precision.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_290_Athena_Commando_F_Motorcyclist_Retrac",
+		"name": "Harlowe",
+		"description": "Reality is what you make it.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_293_Athena_Commando_M_ParallelComic_Retrac",
+		"name": "Spider-Man",
+		"description": "Just your friendly neighborhood wall-crawler.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -22283,6 +25343,186 @@
 		"id": "CID_A_311_Athena_Commando_F_ScholarFestiveWinter_Retrac",
 		"name": "Blizzabelle",
 		"description": "Voted Teen Queen of Winterfest by a jury of her witchy peers.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_313_Athena_Commando_M_BlizzardBomber_Retrac",
+		"name": "Cozy Knit Jonesy",
+		"description": "Perfect for snuggling up on cold Winterfest nights.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_314_Athena_Commando_F_NightCapsule_TAK2P_Retrac",
+		"name": "Nalia",
+		"description": "Fierce guardian of her ancestral frozen forests.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_315_Athena_Commando_M_NightCapsule_B31L1_Retrac",
+		"name": "Frigid Foregoer",
+		"description": "Thawed and ready for revenge.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_316_Athena_Commando_M_Lateral_K8XD9_Retrac",
+		"name": "Spider-Man (No Way Home)",
+		"description": "High school was hard enough even before Peter Parker got spider-powers.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_319_Athena_Commando_F_Peppermint_Retrac",
+		"name": "Reina",
+		"description": "A ruthless reindeer warrior with a very shiny eyepatch.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_320_Athena_Commando_M_CatburglarWinter_Retrac",
+		"name": "Icebound Midas",
+		"description": "Golden touch, cold to touch.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_321_Athena_Commando_F_JurassicArchaeologyWinter_Retrac",
+		"name": "Ice Crystal",
+		"description": "You ever heard of the ice age?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_322_Athena_Commando_F_RenegadeRaiderIce_Retrac",
+		"name": "Permafrost Raider",
+		"description": "What could freeze a heart that burns?\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_323_Athena_Commando_M_BananaWinter_Retrac",
+		"name": "Polar Peely",
+		"description": "That's one cool banana.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -22520,6 +25760,26 @@
 		}
 	},
 	{
+		"id": "CID_A_374_Athena_Commando_F_Binary_Retrac",
+		"name": "The Imagined",
+		"description": "Her past is the key to our future. One of The Seven.\nPart of the The Seven set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "CID_A_381_Athena_Commando_F_CactusRocker_3HTBV_Retrac",
 		"name": "Lyric",
 		"description": "Happy Coachella.\nPart of the Retrac set.",
@@ -22603,6 +25863,66 @@
 		"id": "CID_A_413_Athena_Commando_M_Glare_Retrac",
 		"name": "Toni",
 		"description": "They're a classic throwback with style to spare.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_425_Athena_Commando_F_BlueJay_Retrac",
+		"name": "Evie",
+		"description": "Criminal. Vigilante. And the Peace Syndicate's secret weapon.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_428_Athena_Commando_F_PinkWidow_Retrac",
+		"name": "Sabina",
+		"description": "Her bridges are burned, there's no turning back.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "CID_A_430_Athena_Commando_M_SpectacleWeb_Retrac",
+		"name": "Spider-Man Zero",
+		"description": "Battle ready friendly neighborhood wall-crawler.\nPart of the Retrac set.",
 		"type":
 		{
 			"backendValue": "AthenaCharacter",
@@ -23160,6 +26480,266 @@
 		}
 	},
 	{
+		"id": "EID_SilentTempo",
+		"name": "",
+		"description": "",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Banana_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_BaseballBats_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Brain_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Burger_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Duck_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Eye_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_GG_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Hand_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Head_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Pumpkin_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Scythe_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_Z_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
 		"id": "Emoticon_S36_Ranked1_Retrac",
 		"name": "Emoticon",
 		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
@@ -23181,6 +26761,86 @@
 	},
 	{
 		"id": "Emoticon_S36_Ranked2_Retrac",
+		"name": "Emoticon",
+		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaDance",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Character_SilentTempo_Retrac",
+		"name": "Era",
+		"description": "The past lives within her.\nPart of the Retrac set.",
+		"type":
+		{
+			"backendValue": "AthenaCharacter",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Transcendent",
+			"displayValue": "Transcendent"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "RetracCurrency",
+		"name": "Retrac Currency",
+		"description": "Earned through achievements, tournaments and challenges. Spend it in the Retrac Shop.",
+		"type":
+		{
+			"backendValue": "Token",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "RefundTicketTopUp",
+		"name": "Refund Ticket Top Up",
+		"description": "Refund Ticket Top Up",
+		"type":
+		{
+			"backendValue": "Token",
+			"displayValue": ""
+		},
+		"rarity":
+		{
+			"backendValue": "EFortRarity::Uncommon",
+			"displayValue": "Uncommon"
+		},
+		"set":
+		{
+			"backendValue": "",
+			"displayValue": ""
+		}
+	},
+	{
+		"id": "Emoji_S18_ZombieElastic_FingerWalk_Retrac",
 		"name": "Emoticon",
 		"description": "Express yourself on the battlefield.\nPart of the Retrac set.",
 		"type":
@@ -23412,26 +27072,6 @@
 		{
 			"backendValue": "EFortRarity::Mythic",
 			"displayValue": "Mythic"
-		},
-		"set":
-		{
-			"backendValue": "",
-			"displayValue": ""
-		}
-	},
-	{
-		"id": "RefundTicketTopUp",
-		"name": "Refund Ticket Top Up",
-		"description": "Refund Ticket Top Up",
-		"type":
-		{
-			"backendValue": "Token",
-			"displayValue": ""
-		},
-		"rarity":
-		{
-			"backendValue": "EFortRarity::Uncommon",
-			"displayValue": "Uncommon"
 		},
 		"set":
 		{
